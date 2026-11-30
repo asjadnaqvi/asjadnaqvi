@@ -37,7 +37,7 @@
 :clock10: My **Stata dataviz** packages:
 
 
-|#|Package|Stars|Version|Date|Description|
+|#|Package|Stars|Version|Release date|Description|
 | --- |----| ---- | ---- | ---- | ----- |
 | 13 | [alluvial](https://github.com/asjadnaqvi/stata-alluvial) | [![GitHub stars for alluvial](https://img.shields.io/github/stars/asjadnaqvi/stata-alluvial?style=flat&label=%E2%98%85)](https://github.com/asjadnaqvi/stata-alluvial/stargazers) | ![version](https://img.shields.io/github/v/release/asjadnaqvi/stata-alluvial?label=) | ![release](https://img.shields.io/github/release-date/asjadnaqvi/stata-alluvial?label=) | Alluvial charts |
 | 8| [arcplot](https://github.com/asjadnaqvi/stata-arcplot) | [![GitHub stars for arcplot](https://img.shields.io/github/stars/asjadnaqvi/stata-arcplot?style=flat&label=%E2%98%85)](https://github.com/asjadnaqvi/stata-arcplot/stargazers) | ![version](https://img.shields.io/github/v/release/asjadnaqvi/stata-arcplot?label=) | ![release](https://img.shields.io/github/release-date/asjadnaqvi/stata-arcplot?label=) | Arc plots |
